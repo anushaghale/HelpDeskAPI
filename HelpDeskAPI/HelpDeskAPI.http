@@ -1,0 +1,11 @@
+@HelpDeskAPI_HostAddress = http://localhost:5161
+
+GET {{HelpDeskAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{HelpDeskAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
