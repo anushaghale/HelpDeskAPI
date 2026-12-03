@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelpDeskAPI\\HelpDeskAPI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 110,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:40:59.056Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Services\\UserService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAqwGoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:31:53.286Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAqwNwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:30:53.514Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Interfaces\\ITicketRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:04:37.769Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:16:57.932Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateTicketDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\DTOs\\CreateTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:16:17.703Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Repositories\\TicketRepository.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:15:37.866Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Services\\TicketService.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAKcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:13:15.241Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:12:27.014Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T07:11:25.377Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T17:16:41.529Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T16:08:30.204Z",
+              "OwnerCaption": "DbInitializer.cs"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\appsettings.json",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T11:52:38.157Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Program.cs",
+              "RelativeDocumentMoniker": "HelpDeskAPI\\HelpDeskAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\HelpDeskAPI_backend\\HelpDeskAPI\\HelpDeskAPI\\Program.cs",
+              "RelativeToolTip": "HelpDeskAPI\\HelpDeskAPI\\Program.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAqwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:05:37.153Z",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

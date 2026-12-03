@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\HelpDeskAPI",
+    "\\HelpDeskAPI\\HelpDeskAPI",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Controllers",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Data",
+    "\\HelpDeskAPI\\HelpDeskAPI\\DTOs",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Interfaces",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Models",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Repositories",
+    "\\HelpDeskAPI\\HelpDeskAPI\\Services"
+  ],
+  "SelectedNode": "\\HelpDeskAPI\\HelpDeskAPI",
+  "PreviewInSolutionExplorer": false
+}
