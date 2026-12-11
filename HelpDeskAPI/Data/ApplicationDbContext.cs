@@ -16,9 +16,21 @@ public class ApplicationDbContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        modelBuilder.Entity<User>()
-            .HasIndex(u => u.Email)
-            .IsUnique();
+        base.OnModelCreating(modelBuilder);
+
+        // Employee who created the ticket
+        modelBuilder.Entity<Ticket>()
+            .HasOne(t => t.User)
+            .WithMany(u => u.Tickets)
+            .HasForeignKey(t => t.UserId)
+            .OnDelete(DeleteBehavior.Restrict);
+
+        // Technician assigned to the ticket
+        modelBuilder.Entity<Ticket>()
+            .HasOne(t => t.AssignedTechnician)
+            .WithMany(u => u.AssignedTickets)
+            .HasForeignKey(t => t.AssignedTechnicianId)
+            .OnDelete(DeleteBehavior.Restrict);
     }
 
 

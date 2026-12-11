@@ -31,6 +31,19 @@ namespace HelpDeskAPI.Services
 
         public async Task<User> CreateUser(User user, string password)
         {
+            return await CreateUserWithRole(user, password, "Employee");
+        }
+
+        public async Task<User> CreateTechnician(User user, string password)
+        {
+            return await CreateUserWithRole(user, password, "Technician");
+        }
+
+        private async Task<User> CreateUserWithRole(
+            User user,
+            string password,
+            string role)
+        {
             var existingUser = await _userRepository.GetUserByEmail(user.Email);
 
             if (existingUser != null)
@@ -38,14 +51,13 @@ namespace HelpDeskAPI.Services
                 throw new InvalidOperationException("Email already registered.");
             }
 
-            user.Role = "Employee";
+            user.Role = role;
 
             user.PasswordHash = _passwordHasher.HashPassword(user, password);
-            
+
             await _userRepository.AddUser(user);
 
             return user;
-
         }
 
         public async Task<User?> UpdateUser(int id, User updatedUser)

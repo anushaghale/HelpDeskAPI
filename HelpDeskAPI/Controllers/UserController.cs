@@ -103,7 +103,7 @@ namespace HelpDeskAPI.Controllers
         }
 
         [HttpPost("Login")]
-        
+
         public async Task<IActionResult> Login([FromBody] LoginDto dto)
         {
             var user = await _userService.Login(dto.Email, dto.Password);
@@ -125,7 +125,7 @@ namespace HelpDeskAPI.Controllers
                     Email = user.Email,
                     Role = user.Role
                 }
-        });
+            });
 
         }
 
@@ -167,12 +167,67 @@ namespace HelpDeskAPI.Controllers
         public async Task<IActionResult> DeleteUser(int id)
         {
             bool result = await _userService.DeleteUser(id);
-            if(!result)
+            if (!result)
             {
                 return NotFound();
             }
             return NoContent();
         }
-    }
 
+
+        [HttpPost("technicians")]
+        [Authorize(Roles = "Admin")]
+        public async Task<IActionResult> CreateTechnician(
+        [FromBody] CreateTechnicianDto dto)
+        {
+            var user = new User
+            {
+                Name = dto.Name,
+                Email = dto.Email
+            };
+
+            try
+            {
+                var createdUser = await _userService.CreateTechnician(
+                    user,
+                    dto.Password
+                );
+
+                return CreatedAtAction(
+                    nameof(GetUserById),
+                    new { id = createdUser.Id },
+                    new UserResponseDto
+                    {
+                        Id = createdUser.Id,
+                        Name = createdUser.Name,
+                        Email = createdUser.Email,
+                        Role = createdUser.Role
+                    }
+                );
+            }
+            catch (InvalidOperationException ex)
+            {
+                return Conflict(new { message = ex.Message });
+            }
+        }
+
+        [HttpGet("technicians")]
+        [Authorize(Roles = "Admin")]
+        public async Task<IActionResult> GetTechnicians()
+        {
+            var users = await _userService.GetAllUsers();
+
+            var technicians = users
+                .Where(user => user.Role == "Technician")
+                .Select(user => new UserResponseDto
+                {
+                    Id = user.Id,
+                    Name = user.Name,
+                    Email = user.Email,
+                    Role = user.Role
+                });
+
+            return Ok(technicians);
+        }
     }
+}

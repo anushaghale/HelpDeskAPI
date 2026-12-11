@@ -30,4 +30,14 @@ public interface ITicketRepository
     Task UpdateTicket(Ticket ticket);
     Task DeleteTicket(Ticket ticket);
 
+    Task<List<Ticket>> GetTicketsByTechnicianId(
+    int technicianId,
+    int page,
+    int pageSize,
+    string? status);
+
+    Task<int> GetTotalTicketsByTechnicianId(
+        int technicianId,
+        string? status);
+
 }

@@ -12,15 +12,24 @@ public class ApplicationDbContextFactory
     {
         var configuration = new ConfigurationBuilder()
             .SetBasePath(Directory.GetCurrentDirectory())
-            .AddJsonFile("appsettings.json")
+            .AddJsonFile("appsettings.json", optional: true)
+            .AddUserSecrets<ApplicationDbContextFactory>()
             .Build();
+
+        var connectionString =
+            configuration.GetConnectionString("DefaultConnection");
+
+        if (string.IsNullOrWhiteSpace(connectionString))
+        {
+            throw new InvalidOperationException(
+                "Connection string not found in User Secrets."
+            );
+        }
 
         var optionsBuilder =
             new DbContextOptionsBuilder<ApplicationDbContext>();
 
-        optionsBuilder.UseNpgsql(
-            configuration.GetConnectionString("DefaultConnection")
-        );
+        optionsBuilder.UseNpgsql(connectionString);
 
         return new ApplicationDbContext(optionsBuilder.Options);
     }

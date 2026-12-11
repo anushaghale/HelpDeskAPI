@@ -116,4 +116,40 @@ public class TicketRepository : ITicketRepository
         return await query.CountAsync();
     }
 
+    public async Task<List<Ticket>> GetTicketsByTechnicianId(
+    int technicianId,
+    int page,
+    int pageSize,
+    string? status)
+    {
+        var query = _context.Tickets
+            .Where(t => t.AssignedTechnicianId == technicianId);
+
+        if (!string.IsNullOrEmpty(status))
+        {
+            query = query.Where(t => t.Status == status);
+        }
+
+        return await query
+            .OrderBy(t => t.Id)
+            .Skip((page - 1) * pageSize)
+            .Take(pageSize)
+            .ToListAsync();
+    }
+
+    public async Task<int> GetTotalTicketsByTechnicianId(
+        int technicianId,
+        string? status)
+    {
+        var query = _context.Tickets
+            .Where(t => t.AssignedTechnicianId == technicianId);
+
+        if (!string.IsNullOrEmpty(status))
+        {
+            query = query.Where(t => t.Status == status);
+        }
+
+        return await query.CountAsync();
+    }
+
 }

@@ -37,11 +37,11 @@ public class TicketsController : ControllerBase
             User.FindFirstValue(ClaimTypes.NameIdentifier)!
         );
 
-        var isAdmin = User.IsInRole("Admin");
+        var role = User.FindFirstValue(ClaimTypes.Role);
 
         var result = await _ticketService.GetTicketsForUser(
             userId,
-            isAdmin,
+            role!,
             page,
             pageSize,
             status
@@ -134,6 +134,44 @@ public class TicketsController : ControllerBase
         }
 
         return NoContent();
+    }
+
+    [HttpPost("{id}/assign")]
+    [Authorize(Roles = "Admin")]
+    public async Task<IActionResult> AssignTicket(
+    int id,
+    AssignTicketDto dto)
+    {
+        var result = await _ticketService.AssignTicket(
+            id,
+            dto.TechnicianId
+        );
+
+        if (result.Ticket == null)
+        {
+            return BadRequest(new
+            {
+                message = result.Error
+            });
+        }
+
+        return Ok(new
+        {
+            message = "Ticket assigned successfully.",
+            ticket = new
+            {
+                result.Ticket.Id,
+                result.Ticket.Title,
+                result.Ticket.Description,
+                result.Ticket.Status,
+                result.Ticket.Priority,
+                result.Ticket.Category,
+                result.Ticket.UserId,
+                result.Ticket.AssignedTechnicianId,
+                result.Ticket.CreatedAt,
+                result.Ticket.UpdatedAt
+            }
+        });
     }
 
 }

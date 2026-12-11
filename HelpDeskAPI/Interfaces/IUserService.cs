@@ -15,4 +15,6 @@ public interface IUserService
     Task<bool> DeleteUser(int id);
 
     Task<User?> Login(string email, string password);
+
+    Task<User> CreateTechnician(User user, string password);
 }

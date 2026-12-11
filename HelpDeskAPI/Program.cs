@@ -13,10 +13,14 @@ using HelpDeskAPI.Middleware;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
+var connectionString =
+    builder.Configuration.GetConnectionString("DefaultConnection");
+
+Console.WriteLine(
+    $"Database connection string loaded: {!string.IsNullOrWhiteSpace(connectionString)}"
+);
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(
-        builder.Configuration.GetConnectionString("DefaultConnection")
-    )
+    options.UseNpgsql(connectionString)
 );
 builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
 

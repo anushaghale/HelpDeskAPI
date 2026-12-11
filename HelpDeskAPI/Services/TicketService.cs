@@ -7,10 +7,12 @@ namespace HelpDeskAPI.Services
     public class TicketService : ITicketService
     {
         private readonly ITicketRepository _ticketRepository;
+        private readonly IUserRepository _userRepository;
 
-        public TicketService(ITicketRepository ticketRepository)
+        public TicketService(ITicketRepository ticketRepository, IUserRepository userRepository)
         {
             _ticketRepository = ticketRepository;
+            _userRepository = userRepository;
         }
 
         public async Task<Ticket> CreateTicket(Ticket ticket)
@@ -55,33 +57,41 @@ namespace HelpDeskAPI.Services
                 return false;
             }
 
-            if(!isAdmin && ticket.UserId != userId)
+            if (!isAdmin && ticket.UserId != userId)
             {
                 return false;
             }
 
-           await _ticketRepository.DeleteTicket(ticket);
+            await _ticketRepository.DeleteTicket(ticket);
 
             return true;
         }
 
 
-        public async Task<PaginatedResponse<Ticket>> GetTicketsForUser(
-            int userId,
-            bool isAdmin,
-            int page,
-            int pageSize,
-            string? status)
+       public async Task<PaginatedResponse<Ticket>> GetTicketsForUser(
+      int userId,
+      string role,
+      int page,
+      int pageSize,
+      string? status)
         {
             List<Ticket> tickets;
             int totalRecords;
 
-            if (isAdmin)
+            if (role == "Admin")
             {
                 tickets = await _ticketRepository.GetAllTickets(
                     page, pageSize, status);
 
                 totalRecords = await _ticketRepository.GetTotalTickets(status);
+            }
+            else if (role == "Technician")
+            {
+                tickets = await _ticketRepository.GetTicketsByTechnicianId(
+                    userId, page, pageSize, status);
+
+                totalRecords = await _ticketRepository.GetTotalTicketsByTechnicianId(
+                    userId, status);
             }
             else
             {
@@ -98,10 +108,10 @@ namespace HelpDeskAPI.Services
                 CurrentPage = page,
                 PageSize = pageSize,
                 TotalRecords = totalRecords,
-                TotalPages = (int)Math.Ceiling((double)totalRecords / pageSize)
+                TotalPages = (int)Math.Ceiling(
+                    (double)totalRecords / pageSize)
             };
         }
-
 
         public async Task<Ticket?> GetTicketByIdForUser(
         int ticketId, int userId, bool isAdmin)
@@ -121,5 +131,36 @@ namespace HelpDeskAPI.Services
             return ticket;
         }
 
+
+
+
+        public async Task<(Ticket? Ticket, string? Error)> AssignTicket(
+        int ticketId,
+        int technicianId)
+        {
+            // Find the ticket
+            var ticket = await _ticketRepository.GetTicketById(ticketId);
+
+            if (ticket == null)
+            {
+                return (null, "Ticket not found.");
+            }
+
+            // Find the selected technician
+            var technician = await _userRepository.GetUserById(technicianId);
+
+            if (technician == null || technician.Role != "Technician")
+            {
+                return (null, "Selected user is not a valid technician.");
+            }
+
+            // Assign technician
+            ticket.AssignedTechnicianId = technicianId;
+            ticket.UpdatedAt = DateTime.UtcNow;
+
+            await _ticketRepository.UpdateTicket(ticket);
+
+            return (ticket, null);
+        }
     }
 }

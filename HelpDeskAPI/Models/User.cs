@@ -12,4 +12,6 @@ public class User
     public string Role { get; set; } = "Employee";
 
     public ICollection<Ticket> Tickets { get; set; } = new List<Ticket>();
+
+    public ICollection<Ticket> AssignedTickets { get; set; } = new List<Ticket>();
 }
